@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this list, please cite it as below. Se você usar esta lista, cite conforme abaixo."
 type: dataset
-title: "cursos-gratuitos-seo-marketing-digital: cursos e certificações gratuitos e oficiais de SEO, IA generativa, analytics, anúncios e marketing digital (Google Skillshop, Google Analytics, Microsoft Learn, Meta Blueprint, HubSpot Academy, Semrush Academy, Anthropic Academy e outros) em português, inglês e espanhol"
-abstract: "Curated list of free official courses and certifications on SEO, generative AI, analytics, ads, social media, content and digital marketing, each published by the company that owns the product or platform or by a public body: issuer, topic, official links in Portuguese, English and Spanish when they exist, duration, certificate or badge, certificate validity and check date, plus the courses left out (paid, paid exam, retired or without an official page) with the reason. Curated by Lucas Ferraz."
-version: 1.0.0
+title: "cursos-gratuitos-seo-marketing-digital: cursos e certificações gratuitos e oficiais de SEO, GEO, IA generativa, analytics, anúncios e marketing digital (Google Skillshop, Google Analytics, Microsoft Learn, Meta Blueprint, HubSpot Academy, Semrush Academy, Anthropic Academy e outros) em português, inglês e espanhol"
+abstract: "Curated list of free official courses and certifications on SEO, GEO and AI search, generative AI, analytics, ads, social media, content and digital marketing, each published by the company that owns the product or platform or by a public body: issuer, topic, official links in Portuguese, English and Spanish when they exist, duration, certificate or badge, certificate validity and check date, plus the courses left out (paid, paid exam, retired or without an official page) with the reason. Curated by Lucas Ferraz."
+version: 1.1.0
 date-released: 2026-12-18
 authors:
   - family-names: Ferraz
@@ -26,6 +26,8 @@ keywords:
   - hubspot-academy
   - semrush-academy
   - generative-ai
+  - answer-engine-optimization
+  - ai-search
   - digital-marketing
   - seo
   - generative-engine-optimization

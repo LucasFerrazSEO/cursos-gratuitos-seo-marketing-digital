@@ -6,6 +6,23 @@ All notable changes to this project are documented here. The format follows
 validity fixes, minor for new courses or topics, major for changed ids,
 topics or file formats.
 
+## [1.1.0] - 2026-12-18
+
+### Added
+
+- A GEO and AI search topic with 8 courses: five new ones (Ahrefs Brand
+  Radar, HubSpot Implementing AEO, The Open University introduction to
+  GEO, Surfer AI Search Optimization Masterclass and Conductor Agentic
+  AEO Academy) and three that were under generative AI (Ahrefs AEO,
+  Semrush AI Visibility Essentials and HubSpot AEO Fundamentals).
+- Five GEO courses evaluated and left out, with the reason.
+- A FAQ entry on how few official GEO courses exist.
+
+### Changed
+
+- The topic "Generative AI and GEO" was split into "GEO and AI search"
+  (`geo`) and "Generative AI" (`ai`).
+
 ## [1.0.0] - 2026-12-18
 
 ### Added

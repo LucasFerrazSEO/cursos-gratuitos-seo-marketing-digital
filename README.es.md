@@ -5,7 +5,8 @@
 [![Contenido: CC BY 4.0](https://img.shields.io/badge/Contenido-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSE-CODE) [![validate](https://github.com/LucasFerrazSEO/cursos-gratuitos-seo-marketing-digital/actions/workflows/validate.yml/badge.svg)](https://github.com/LucasFerrazSEO/cursos-gratuitos-seo-marketing-digital/actions/workflows/validate.yml)
 
 Lista curada de **cursos y certificaciones gratuitos y oficiales de SEO,
-IA generativa, analítica, anuncios y marketing digital**, cada uno
+GEO (Generative Engine Optimization) y búsqueda con IA, IA generativa,
+analítica, anuncios y marketing digital**, cada uno
 ofrecido por la empresa dueña del producto o de la plataforma (Google,
 Microsoft, Meta, LinkedIn, TikTok, Amazon, HubSpot, Semrush, Anthropic y
 otras) o por un organismo público. Para cada curso, la lista indica el
@@ -27,7 +28,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Qué es | Lista curada de cursos y certificaciones gratuitos publicados por el propio emisor, sobre SEO, IA generativa, analítica, anuncios, redes sociales, contenido y marketing digital |
 | Para quién es | Quien empieza en SEO o marketing digital, profesionales que quieren un certificado gratuito de la plataforma que usan, equipos que capacitan a su personal y docentes que arman un plan de estudio |
 | Qué problema resuelve | Saber qué cursos gratuitos son oficiales, cuáles emiten certificado, cuánto tiempo vale y si hay versión en portugués o español, sin depender de páginas de reventa |
-| Qué incluye | 48 cursos y certificaciones gratuitos de 15 empresas y del Sebrae, en 7 temas (SEO, IA generativa y GEO, analítica, anuncios, redes sociales, contenido, marketing digital): 21 con versión en portugués, 16 con versión en español y 32 con certificado o insignia, más 31 cursos evaluados y dejados fuera con el motivo, y los mismos datos en CSV y JSON |
+| Qué incluye | 53 cursos y certificaciones gratuitos de 17 empresas, The Open University y el Sebrae, en 8 temas (SEO, GEO y búsqueda con IA, IA generativa, analítica, anuncios, redes sociales, contenido, marketing digital): 21 con versión en portugués, 18 con versión en español y 35 con certificado o insignia, más 36 cursos evaluados y dejados fuera con el motivo, y los mismos datos en CSV y JSON |
 | Idioma del contenido | Inglés, con versiones de este README en portugués y español |
 | Superficies relacionadas | Google Search, Google Ads, Google Analytics, Bing, Meta, LinkedIn, TikTok, Amazon Ads, ChatGPT, Claude, Gemini |
 | Limitaciones | Los programas cambian sin aviso, algunas páginas no indican duración ni validez, y un curso gratuito no implica un examen gratuito. Ver [Limitaciones](#limitaciones) |
@@ -57,13 +58,14 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Tema | Cursos | Con versión en PT | Con versión en ES | Con certificado o insignia |
 |---|---|---|---|---|
 | [SEO](#seo) | 7 | 0 | 0 | 6 |
-| [IA generativa y GEO](#ia-generativa-y-geo) | 11 | 4 | 4 | 9 |
+| [GEO y búsqueda con IA](#geo-y-búsqueda-con-ia) | 8 | 0 | 2 | 6 |
+| [IA generativa](#ia-generativa) | 8 | 4 | 4 | 6 |
 | [Analítica](#analítica) | 6 | 1 | 0 | 1 |
 | [Anuncios](#anuncios) | 8 | 7 | 7 | 8 |
 | [Redes sociales](#redes-sociales) | 6 | 4 | 3 | 2 |
 | [Contenido](#contenido) | 3 | 0 | 0 | 1 |
 | [Marketing digital](#marketing-digital) | 7 | 5 | 2 | 5 |
-| **Total** | **48** | **21** | **16** | **32** |
+| **Total** | **53** | **21** | **18** | **35** |
 <!-- END:topics -->
 
 ## Cómo leer las tablas
@@ -102,21 +104,31 @@ mantienen como los publica el emisor.
 | [SEO for beginners training](https://yoast.com/academy/free-seo-training-seo-for-beginners/) | Yoast SEO Academy | [EN](https://yoast.com/academy/free-seo-training-seo-for-beginners/) | Unas 2 h de video | Certificado | No indicada | La página dice que incluye certificado e insignia; los otros cursos gratuitos de Yoast cubren datos estructurados, WordPress y el plugin Yoast. |
 | [Structured data for beginners training](https://yoast.com/academy/free-seo-training-structured-data-for-beginners/) | Yoast SEO Academy | [EN](https://yoast.com/academy/free-seo-training-structured-data-for-beginners/) | No indicada | Certificado | No indicada | Listado por Yoast entre cinco cursos gratuitos, cada uno con certificado; duración no leída. |
 
-### IA generativa y GEO
+### GEO y búsqueda con IA
 
 | Curso | Emisor | Versiones | Duración | Certificado | Validez | Nota |
 |---|---|---|---|---|---|---|
 | [Answer Engine Optimization (AEO) Course](https://ahrefs.com/academy/aeo-course) | Ahrefs Academy | [EN](https://ahrefs.com/academy/aeo-course) | 1 h 26 min, 12 lecciones | Certificado tras un examen | No indicada | Curso gratuito sobre cómo funciona la búsqueda con IA y cómo ser recomendado; examen opcional de 50 preguntas, costo y vigencia no constan en las páginas leídas. |
+| [How to Use Brand Radar](https://ahrefs.com/es/academy/how-to-use-brand-radar) | Ahrefs Academy | [EN](https://ahrefs.com/academy/how-to-use-brand-radar) · [ES](https://ahrefs.com/es/academy/how-to-use-brand-radar) | Unos 29 min, 10 lecciones | Sin certificado | - | Cubre el monitoreo de la visibilidad de marca en IA, la comparación con competidores, dominios y páginas citados y prompts personalizados en Brand Radar; la página no menciona certificado. |
+| [Agentic AEO Academy](https://www.conductor.com/lp/agentic-aeo-academy/) | Conductor | [EN](https://www.conductor.com/lp/agentic-aeo-academy/) | 5 semanas, una lección por correo a la semana | Sin certificado | - | Curso gratuito por correo de cinco semanas, de los fundamentos de AEO a la escala agéntica; la página no menciona certificado. |
+| [AEO Fundamentals](https://academy.hubspot.com/courses/seo-training) | HubSpot Academy | [EN](https://academy.hubspot.com/courses/seo-training) | 2 h 20 min, 7 lecciones | Certificado | No indicada | Certificación gratuita sobre estrategia de contenido para ganar visibilidad en búsquedas y respuestas de IA; la página no indica vigencia ni formato del examen. |
+| [Implementing AEO With HubSpot](https://academy.hubspot.com/es/courses/implementing-aeo-with-hubspot-certification) | HubSpot Academy | [EN](https://academy.hubspot.com/courses/implementing-aeo-with-hubspot-certification-en) · [ES](https://academy.hubspot.com/es/courses/implementing-aeo-with-hubspot-certification) | 2 h 58 min, 7 lecciones | Certificado | No indicada | Usa las herramientas de AEO de HubSpot (monitoreo de visibilidad en IA, panel, datos de citas); la página indica que se necesita el acceso adecuado a HubSpot y no informa examen, vigencia ni versión en portugués. |
+| [AI Visibility Essentials with Semrush](https://academy.semrush.com/ai-seo-course) | Semrush Academy | [EN](https://academy.semrush.com/ai-seo-course) | 18 lecciones en video | Certificado tras un examen | No indicada | Cubre seguimiento de prompts, fuentes citadas y corrección de páginas que la IA no lee; examen de certificación listado en el catálogo. |
+| [AI Search Optimization Masterclass](https://surfer.ai/academy/ai-search-optimization-masterclass) | Surfer | [EN](https://surfer.ai/academy/ai-search-optimization-masterclass) | Unas 2 h, 20 lecciones | Certificado tras un examen | 24 meses | Aprobar el examen final (17 de 20 correctas, 85%) otorga el certificado AI Search Optimization Expert; la página está solo en inglés. |
+| [Introduction to Generative Engine Optimization (GEO)](https://www.open.edu/openlearncreate/course/view.php?id=15505) | The Open University (OpenLearn Create) | [EN](https://www.open.edu/openlearncreate/course/view.php?id=15505) | 1 h | Certificado | No indicada | Explica qué es GEO, por qué los chatbots de IA recomiendan ciertas fuentes, en qué se diferencia de SEO y cómo escribir contenido para GEO; al terminar se obtiene una constancia de participación gratuita. |
+
+### IA generativa
+
+| Curso | Emisor | Versiones | Duración | Certificado | Validez | Nota |
+|---|---|---|---|---|---|---|
 | [AI Fluency for small businesses](https://academy.claude.com/courses/ai-fluency-for-small-businesses) | Anthropic Academy | [EN](https://academy.claude.com/courses/ai-fluency-for-small-businesses) | 3,5 h, 8 lecciones | Insignia digital | No indicada | La página lo etiqueta como curso gratuito, con insignia; recomienda hacer antes el curso Framework and foundations. |
 | [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Anthropic Academy | [EN](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Unas 4 h, 14 lecciones | Insignia digital | No indicada | La insignia de finalización se obtiene tras la evaluación final; el catálogo describe los cursos como gratuitos. |
 | [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations) | Anthropic Academy | [EN](https://academy.claude.com/courses/ai-capabilities-and-limitations) | 3,5 h, 13 lecciones | Insignia digital | No indicada | Indica insignia de finalización y un cuestionario; el catálogo describe los cursos como gratuitos. |
 | [Claude 101](https://academy.claude.com/courses/claude-101) | Anthropic Academy | [EN](https://academy.claude.com/courses/claude-101) | Unas 2,5 h, 13 lecciones | Insignia digital | No indicada | La página indica insignia de finalización y un cuestionario ligado a un certificado de finalización; se acepta cuenta gratuita de Claude, pero algunas funciones prácticas requieren plan de pago. |
 | [Introduction to Generative AI](https://www.skills.google/course_templates/536?locale=es) | Google Skills (Google Cloud) | [PT](https://www.skills.google/course_templates/536?locale=pt_BR) · [EN](https://www.skills.google/course_templates/536) · [ES](https://www.skills.google/course_templates/536?locale=es) | 45 min | Insignia digital | No indicada | Curso introductorio de microaprendizaje que otorga una insignia; la página no indica el precio del curso, el plan Starter es gratuito. |
 | [Introduction to Large Language Models](https://www.skills.google/course_templates/539?locale=es) | Google Skills (Google Cloud) | [PT](https://www.skills.google/course_templates/539?locale=pt_BR) · [EN](https://www.skills.google/course_templates/539) · [ES](https://www.skills.google/course_templates/539?locale=es) | 1 h (la página en pt-BR dice 30 min) | Insignia digital | No indicada | Curso introductorio de microaprendizaje que otorga una insignia; la página no indica el precio del curso, el plan Starter es gratuito. |
-| [AEO Fundamentals](https://academy.hubspot.com/courses/seo-training) | HubSpot Academy | [EN](https://academy.hubspot.com/courses/seo-training) | 2 h 20 min, 7 lecciones | Certificado | No indicada | Certificación gratuita sobre estrategia de contenido para ganar visibilidad en búsquedas y respuestas de IA; la página no indica vigencia ni formato del examen. |
 | [Get started with AI applications and agents on Azure](https://learn.microsoft.com/es-es/training/paths/get-started-ai-apps-agents/) | Microsoft Learn | [PT](https://learn.microsoft.com/pt-br/training/paths/get-started-ai-apps-agents/) · [EN](https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/) · [ES](https://learn.microsoft.com/es-es/training/paths/get-started-ai-apps-agents/) | 8 módulos | Sin certificado | - | Ruta orientada a desarrolladores (requisito: conceptos básicos de informática y Python) sobre IA generativa y agentes, análisis de texto, voz, visión, extracción de información y Foundry IQ. |
 | [Introduction to generative AI and agents](https://learn.microsoft.com/es-es/training/modules/fundamentals-generative-ai/) | Microsoft Learn | [PT](https://learn.microsoft.com/pt-br/training/modules/fundamentals-generative-ai/) · [EN](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) · [ES](https://learn.microsoft.com/es-es/training/modules/fundamentals-generative-ai/) | 7 unidades | Sin certificado | - | Cubre conceptos de IA generativa, LLM, redacción de prompts y agentes de IA; la evaluación del módulo da una designación de aprobado en el perfil de Learn, no un certificado. |
-| [AI Visibility Essentials with Semrush](https://academy.semrush.com/ai-seo-course) | Semrush Academy | [EN](https://academy.semrush.com/ai-seo-course) | 18 lecciones en video | Certificado tras un examen | No indicada | Cubre seguimiento de prompts, fuentes citadas y corrección de páginas que la IA no lee; examen de certificación listado en el catálogo. |
 
 ### Analítica
 
@@ -214,6 +226,11 @@ oficial, con el motivo.
 | [Generative AI self-paced courses](https://www.nvidia.com/en-us/training/self-paced-courses/) | NVIDIA Deep Learning Institute | Las páginas dicen que muchos cursos son gratuitos y que hay certificado solo en algunos, pero ningún curso de IA generativa específico fue legible. |
 | [Building effective human-agent teams (beta)](https://academy.claude.com/) | Anthropic Academy | Beta, 45 minutos; insignia y costo sin confirmar en su propia página. |
 | [Marketing digital com IA; Sua empresa no mapa](https://loja.sebrae.com.br/cursos/cursos-online) | Sebrae (partner platform) | La página de la plataforma asociada no cargó; duración, costo y certificado sin confirmar. |
+| [Introduction to GEO: Generative Engine Optimization](https://academy.uberall.com/products/courses/introduction-to-geo) | Uberall Academy | La página del curso muestra las lecciones como incluidas en la compra completa, por lo que la gratuidad no está confirmada. |
+| [AI Search: Understanding and tracking visibility with SE Ranking's toolkit](https://seranking.com/academy/seranking-ai-search-toolkit.html) | SE Ranking Academy | El acceso depende de una suscripción a SE Ranking; la página no dice que sea gratuito sin ella. |
+| [AEO Academy](https://www.conductor.com/lp/aeo-academy/) | Conductor | Es una serie de guías e informes escritos, no un curso, y no menciona certificado. |
+| [SEO in the Age of AI Learning Path](https://academy.hubspot.com/seo-in-the-age-of-ai-learning-path) | HubSpot Academy | La página lista seis listas de reproducción, no un curso, y no informa duración ni certificado. |
+| [AI Overviews / AI Mode course](https://developers.google.com/search/docs/appearance/ai-features) | Google | No se encontró ningún curso oficial de Google ni ruta en Skillshop sobre AI Overviews o AI Mode; Google publica documentación para propietarios de sitios (AI features and your website), que no es un curso. |
 <!-- END:excluded -->
 
 ## Preguntas frecuentes
@@ -230,6 +247,17 @@ Central, pero no se encontró ningún certificado de Búsqueda en una página
 oficial. Los certificados gratuitos de Google en esta lista están en
 Skillshop (Ads y Analytics) y en Google Skills (insignias de IA
 generativa).
+
+**¿Existe un curso gratuito y oficial de GEO?**
+Pocos. Solo 8 cursos gratuitos de GEO, optimización para motores de
+respuesta y visibilidad en búsquedas con IA se pudieron confirmar en una
+página oficial, listados en [GEO y búsqueda con IA](#geo-y-búsqueda-con-ia).
+La mayoría viene de proveedores de herramientas de SEO y enseña sus
+propias herramientas de visibilidad en IA; uno es un curso introductorio
+de The Open University. No se encontró ningún curso oficial de Google
+sobre AI Overviews o AI Mode ni de Microsoft sobre Copilot Search.
+Ningún curso de GEO tiene versión en portugués, y dos tienen versión en
+español.
 
 **¿Por qué faltan algunos cursos conocidos?**
 Porque son de pago, porque solo el curso es gratuito y el examen es de
@@ -266,8 +294,8 @@ Sí, también con fines comerciales, siempre que cites la fuente (CC BY
 
 1. Los cursos candidatos se reunieron en los catálogos oficiales de cada
    emisor (Google, Microsoft, Meta, LinkedIn, TikTok, Pinterest, Amazon,
-   HubSpot, Semrush, Ahrefs, Yoast, Anthropic, OpenAI, AWS, IBM y
-   organismos públicos).
+   HubSpot, Semrush, Ahrefs, Yoast, Surfer, Conductor, Anthropic, OpenAI,
+   AWS, IBM, The Open University y organismos públicos).
 2. La página de cada curso se abrió en el sitio del propio emisor en la
    fecha de verificación, y allí se leyeron el precio, la duración, el
    certificado, la validez y las versiones de idioma. Los blogs y los
