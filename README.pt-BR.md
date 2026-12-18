@@ -47,6 +47,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 - [Limitações](#limitações)
 - [Método](#método)
 - [Formatos dos arquivos](#formatos-dos-arquivos)
+- [Saiba mais](#saiba-mais)
 - [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
@@ -323,6 +324,13 @@ python scripts/build.py
 
 O GitHub Actions roda `python scripts/build.py --check` a cada push e
 pull request e falha se os CSVs ou os READMEs estiverem desatualizados.
+
+## Saiba mais
+
+- [O que é SEO?](https://lucasferrazseo.com/glossario/seo/) (verbete do glossário da Lucas Ferraz SEO): como o Google indexa e classifica páginas, com exemplos práticos.
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário da Lucas Ferraz SEO): o que é GEO, a diferença para o SEO e como medir a citação em IA.
+- [O que é AEO (Answer Engine Optimization)?](https://lucasferrazseo.com/glossario/aeo-answer-engine-optimization/) (verbete do glossário da Lucas Ferraz SEO): como uma página vira a resposta direta do Google e das IAs.
+- [Fatores de ranqueamento do Google e o que os vazamentos mostram](https://lucasferraz.com/blog/fatores-de-ranqueamento-do-google/) (artigo de Lucas Ferraz): os fatores do vazamento do Google (2024) e do código do Yandex (2023), conferidos na fonte.
 
 ## Repositórios relacionados
 

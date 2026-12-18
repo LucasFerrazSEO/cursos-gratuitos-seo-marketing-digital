@@ -46,6 +46,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 - [Limitations](#limitations)
 - [Method](#method)
 - [File formats](#file-formats)
+- [Learn more](#learn-more)
 - [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -318,6 +319,15 @@ python scripts/build.py
 
 GitHub Actions runs `python scripts/build.py --check` on every push and
 pull request, and fails if the CSVs or the READMEs are out of date.
+
+## Learn more
+
+These pages are written in Brazilian Portuguese.
+
+- [O que é SEO?](https://lucasferrazseo.com/glossario/seo/) (glossary entry, Lucas Ferraz SEO): how Google indexes and ranks pages, with practical examples.
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (glossary entry, Lucas Ferraz SEO): what GEO is, how it differs from SEO and how citation by AI is measured.
+- [O que é AEO (Answer Engine Optimization)?](https://lucasferrazseo.com/glossario/aeo-answer-engine-optimization/) (glossary entry, Lucas Ferraz SEO): how a page becomes the direct answer in Google and in AI assistants.
+- [Fatores de ranqueamento do Google e o que os vazamentos mostram](https://lucasferraz.com/blog/fatores-de-ranqueamento-do-google/) (article, Lucas Ferraz): ranking factors from the 2024 Google leak and the 2023 Yandex code, checked at the source.
 
 ## Related repositories
 
