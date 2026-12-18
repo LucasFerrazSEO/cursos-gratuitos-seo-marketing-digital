@@ -1,0 +1,1891 @@
+{
+  "topics": {
+    "seo": {
+      "en": "SEO",
+      "pt": "SEO",
+      "es": "SEO"
+    },
+    "geo-ai": {
+      "en": "Generative AI and GEO",
+      "pt": "IA generativa e GEO",
+      "es": "IA generativa y GEO"
+    },
+    "analytics": {
+      "en": "Analytics",
+      "pt": "Analytics",
+      "es": "Analítica"
+    },
+    "ads": {
+      "en": "Ads",
+      "pt": "Anúncios",
+      "es": "Anuncios"
+    },
+    "social": {
+      "en": "Social media",
+      "pt": "Redes sociais",
+      "es": "Redes sociales"
+    },
+    "content": {
+      "en": "Content",
+      "pt": "Conteúdo",
+      "es": "Contenido"
+    },
+    "digital-marketing": {
+      "en": "Digital marketing",
+      "pt": "Marketing digital",
+      "es": "Marketing digital"
+    }
+  },
+  "courses": [
+    {
+      "id": "ahrefs-how-to-use-ahrefs",
+      "issuer": "Ahrefs Academy",
+      "name": "How to Use Ahrefs",
+      "topic": "seo",
+      "level": "intermediate",
+      "urls": {
+        "pt": null,
+        "en": "https://ahrefs.com/academy/how-to-use-ahrefs",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "3 h 18 min, 63 lessons",
+        "pt": "3 h 18 min, 63 aulas",
+        "es": "3 h 18 min, 63 lecciones"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": null,
+      "exam": true,
+      "account_needed": "none (page says no sign-up required)",
+      "note": {
+        "en": "Tool course with a 67-question exam; the exam page needs an Ahrefs login, so exam cost and validity were not confirmed.",
+        "pt": "Curso da ferramenta com prova de 67 questões; a página da prova exige login no Ahrefs, então custo e validade não foram confirmados.",
+        "es": "Curso de la herramienta con examen de 67 preguntas; la página del examen exige login en Ahrefs, así que costo y vigencia no se confirmaron."
+      },
+      "source": [
+        "https://ahrefs.com/academy/how-to-use-ahrefs",
+        "https://ahrefs.com/academy/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ahrefs-seo-course-beginners",
+      "issuer": "Ahrefs Academy",
+      "name": "SEO Course for Beginners",
+      "topic": "seo",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://ahrefs.com/academy/seo-training-course",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "2 h, 14 lessons",
+        "pt": "2 h, 14 aulas",
+        "es": "2 h, 14 lecciones"
+      },
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "none (page says no sign-up required)",
+      "note": {
+        "en": "Video course on keyword research, on-page SEO and link building; no sign-up required.",
+        "pt": "Curso em vídeo sobre pesquisa de palavras-chave, SEO on-page e link building; não exige cadastro.",
+        "es": "Curso en video sobre investigación de palabras clave, SEO on-page y link building; no requiere registro."
+      },
+      "source": [
+        "https://ahrefs.com/academy/seo-training-course"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "semrush-local-seo-essentials",
+      "issuer": "Semrush Academy",
+      "name": "Local SEO Essentials with Semrush",
+      "topic": "seo",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://academy.semrush.com/local-seo-course",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "Under 2 h, 15 video lessons",
+        "pt": "Menos de 2 h, 15 videoaulas",
+        "es": "Menos de 2 h, 15 lecciones en video"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": null,
+      "exam": true,
+      "account_needed": "free Semrush account (sign-in)",
+      "note": {
+        "en": "Google Business Profile, reviews, citations and Maps rank tracking; certification exam listed in the catalog.",
+        "pt": "Perfil da Empresa no Google, avaliações, citações e rastreio de ranking no Maps; prova de certificação listada no catálogo.",
+        "es": "Perfil de Empresa en Google, reseñas, citas y seguimiento de ranking en Maps; examen de certificación listado en el catálogo."
+      },
+      "source": [
+        "https://academy.semrush.com/local-seo-course",
+        "https://academy.semrush.com/page/all-learning"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "semrush-seo-essentials",
+      "issuer": "Semrush Academy",
+      "name": "SEO Essentials with Semrush",
+      "topic": "seo",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://academy.semrush.com/seo-fundamentals-course",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "18 video lessons",
+        "pt": "18 videoaulas",
+        "es": "18 lecciones en video"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": null,
+      "exam": true,
+      "account_needed": "free Semrush account (sign-in)",
+      "note": {
+        "en": "Beginner course on keyword research, on-page, technical and off-page SEO and AI visibility; a certification exam is listed in the catalog, validity not stated.",
+        "pt": "Curso iniciante de pesquisa de palavras-chave, SEO on-page, técnico e off-page e visibilidade em IA; o catálogo lista prova de certificação, validade não informada.",
+        "es": "Curso inicial de investigación de palabras clave, SEO on-page, técnico y off-page y visibilidad en IA; el catálogo lista examen de certificación, vigencia no indicada."
+      },
+      "source": [
+        "https://academy.semrush.com/seo-fundamentals-course",
+        "https://academy.semrush.com/page/all-learning"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "semrush-seo-toolkit-crash-course",
+      "issuer": "Semrush Academy",
+      "name": "SEO Toolkit Crash Course",
+      "topic": "seo",
+      "level": "intermediate",
+      "urls": {
+        "pt": null,
+        "en": "https://academy.semrush.com/seo-toolkit-crash-course",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "Under 1 h, 8 video lessons",
+        "pt": "Menos de 1 h, 8 videoaulas",
+        "es": "Menos de 1 h, 8 lecciones en video"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": null,
+      "exam": true,
+      "account_needed": "free Semrush account (sign-in)",
+      "note": {
+        "en": "Page calls it a free walkthrough course on the Semrush SEO Toolkit; assumes SEO basics.",
+        "pt": "A página o descreve como curso gratuito de passo a passo do SEO Toolkit da Semrush; pressupõe noções de SEO.",
+        "es": "La página lo describe como curso gratuito paso a paso del SEO Toolkit de Semrush; supone nociones de SEO."
+      },
+      "source": [
+        "https://academy.semrush.com/seo-toolkit-crash-course",
+        "https://academy.semrush.com/page/all-learning"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "yoast-seo-for-beginners",
+      "issuer": "Yoast SEO Academy",
+      "name": "SEO for beginners training",
+      "topic": "seo",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://yoast.com/academy/free-seo-training-seo-for-beginners/",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "About 2 h of video",
+        "pt": "Cerca de 2 h de vídeo",
+        "es": "Unas 2 h de video"
+      },
+      "certificate": "certificate",
+      "validity": null,
+      "exam": null,
+      "account_needed": "free Yoast academy account (no payment details)",
+      "note": {
+        "en": "Page says a certificate and a badge are included; the other free Yoast courses cover structured data, WordPress and the Yoast plugin.",
+        "pt": "A página diz que certificado e selo estão incluídos; os outros cursos gratuitos da Yoast cobrem dados estruturados, WordPress e o plugin Yoast.",
+        "es": "La página dice que incluye certificado e insignia; los otros cursos gratuitos de Yoast cubren datos estructurados, WordPress y el plugin Yoast."
+      },
+      "source": [
+        "https://yoast.com/academy/free-seo-training-seo-for-beginners/",
+        "https://yoast.com/academy/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "yoast-structured-data-beginners",
+      "issuer": "Yoast SEO Academy",
+      "name": "Structured data for beginners training",
+      "topic": "seo",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://yoast.com/academy/free-seo-training-structured-data-for-beginners/",
+        "es": null
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "certificate",
+      "validity": null,
+      "exam": null,
+      "account_needed": "free Yoast academy account",
+      "note": {
+        "en": "Listed by Yoast as one of five free courses, each with a certificate; duration not read.",
+        "pt": "Listado pela Yoast entre cinco cursos gratuitos, cada um com certificado; duração não lida.",
+        "es": "Listado por Yoast entre cinco cursos gratuitos, cada uno con certificado; duración no leída."
+      },
+      "source": [
+        "https://yoast.com/academy/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ahrefs-aeo-course",
+      "issuer": "Ahrefs Academy",
+      "name": "Answer Engine Optimization (AEO) Course",
+      "topic": "geo-ai",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://ahrefs.com/academy/aeo-course",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "1 h 26 min, 12 lessons",
+        "pt": "1 h 26 min, 12 aulas",
+        "es": "1 h 26 min, 12 lecciones"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": null,
+      "exam": true,
+      "account_needed": "none (page says no sign-up required)",
+      "note": {
+        "en": "Free course on how AI search works and how to get recommended; optional 50-question exam, cost and validity not stated on the pages read.",
+        "pt": "Curso gratuito sobre como a busca por IA funciona e como ser recomendado; prova opcional de 50 questões, custo e validade não constam nas páginas lidas.",
+        "es": "Curso gratuito sobre cómo funciona la búsqueda con IA y cómo ser recomendado; examen opcional de 50 preguntas, costo y vigencia no constan en las páginas leídas."
+      },
+      "source": [
+        "https://ahrefs.com/academy/aeo-course",
+        "https://ahrefs.com/academy/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anthropic-ai-fluency-small-businesses",
+      "issuer": "Anthropic Academy",
+      "name": "AI Fluency for small businesses",
+      "topic": "geo-ai",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://academy.claude.com/courses/ai-fluency-for-small-businesses",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "3.5 h, 8 lessons",
+        "pt": "3,5 h, 8 aulas",
+        "es": "3,5 h, 8 lecciones"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": true,
+      "account_needed": "Claude Academy account",
+      "note": {
+        "en": "Page labels it a Free course with a badge; recommends taking the Framework and foundations course first.",
+        "pt": "A página o rotula como curso gratuito, com selo; recomenda fazer antes o curso Framework and foundations.",
+        "es": "La página lo etiqueta como curso gratuito, con insignia; recomienda hacer antes el curso Framework and foundations."
+      },
+      "source": [
+        "https://academy.claude.com/courses/ai-fluency-for-small-businesses",
+        "https://academy.claude.com/courses"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anthropic-ai-fluency-framework-foundations",
+      "issuer": "Anthropic Academy",
+      "name": "AI Fluency: Framework and foundations",
+      "topic": "geo-ai",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "About 4 h, 14 lessons",
+        "pt": "Cerca de 4 h, 14 aulas",
+        "es": "Unas 4 h, 14 lecciones"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": true,
+      "account_needed": "free account (sign in to save progress)",
+      "note": {
+        "en": "Completion badge is earned after the final assessment; the catalog page calls the courses free.",
+        "pt": "O selo de conclusão vem após a avaliação final; a página do catálogo descreve os cursos como gratuitos.",
+        "es": "La insignia de finalización se obtiene tras la evaluación final; el catálogo describe los cursos como gratuitos."
+      },
+      "source": [
+        "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+        "https://academy.claude.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anthropic-ai-capabilities-and-limitations",
+      "issuer": "Anthropic Academy",
+      "name": "AI capabilities and limitations",
+      "topic": "geo-ai",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "3.5 h, 13 lessons",
+        "pt": "3,5 h, 13 aulas",
+        "es": "3,5 h, 13 lecciones"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": true,
+      "account_needed": "free account (sign in to save progress)",
+      "note": {
+        "en": "Lists a completion badge and one quiz; the catalog page calls the courses free.",
+        "pt": "Informa selo de conclusão e um quiz; a página do catálogo descreve os cursos como gratuitos.",
+        "es": "Indica insignia de finalización y un cuestionario; el catálogo describe los cursos como gratuitos."
+      },
+      "source": [
+        "https://academy.claude.com/courses/ai-capabilities-and-limitations",
+        "https://academy.claude.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anthropic-claude-101",
+      "issuer": "Anthropic Academy",
+      "name": "Claude 101",
+      "topic": "geo-ai",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://academy.claude.com/courses/claude-101",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "About 2.5 h, 13 lessons",
+        "pt": "Cerca de 2,5 h, 13 aulas",
+        "es": "Unas 2,5 h, 13 lecciones"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": true,
+      "account_needed": "Claude Academy account",
+      "note": {
+        "en": "Page lists a completion badge and a quiz linked to a certificate of completion; a free Claude account is accepted, but some hands-on features need paid plans.",
+        "pt": "A página lista selo de conclusão e um quiz ligado a certificado de conclusão; conta gratuita do Claude é aceita, mas alguns recursos práticos exigem plano pago.",
+        "es": "La página indica insignia de finalización y un cuestionario ligado a un certificado de finalización; se acepta cuenta gratuita de Claude, pero algunas funciones prácticas requieren plan de pago."
+      },
+      "source": [
+        "https://academy.claude.com/courses/claude-101",
+        "https://academy.claude.com/courses"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-skills-intro-generative-ai",
+      "issuer": "Google Skills (Google Cloud)",
+      "name": "Introduction to Generative AI",
+      "topic": "geo-ai",
+      "level": "beginner",
+      "urls": {
+        "pt": "https://www.skills.google/course_templates/536?locale=pt_BR",
+        "en": "https://www.skills.google/course_templates/536",
+        "es": "https://www.skills.google/course_templates/536?locale=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "45 min",
+        "pt": "45 min",
+        "es": "45 min"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Google Skills account",
+      "note": {
+        "en": "Introductory microlearning course that earns a badge; the page does not state the course price, the Starter plan is no-cost.",
+        "pt": "Curso introdutório de microaprendizado que dá um selo; a página não informa o preço do curso, o plano Starter é gratuito.",
+        "es": "Curso introductorio de microaprendizaje que otorga una insignia; la página no indica el precio del curso, el plan Starter es gratuito."
+      },
+      "source": [
+        "https://www.skills.google/course_templates/536",
+        "https://www.skills.google/course_templates/536?locale=pt_BR",
+        "https://skills.google/subscriptions"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-skills-intro-llm",
+      "issuer": "Google Skills (Google Cloud)",
+      "name": "Introduction to Large Language Models",
+      "topic": "geo-ai",
+      "level": "beginner",
+      "urls": {
+        "pt": "https://www.skills.google/course_templates/539?locale=pt_BR",
+        "en": "https://www.skills.google/course_templates/539",
+        "es": "https://www.skills.google/course_templates/539?locale=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "1 h (the pt-BR page says 30 min)",
+        "pt": "1 h (a página em pt-BR diz 30 min)",
+        "es": "1 h (la página en pt-BR dice 30 min)"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Google Skills account",
+      "note": {
+        "en": "Introductory microlearning course that earns a badge; the page does not state the course price, the Starter plan is no-cost.",
+        "pt": "Curso introdutório de microaprendizado que dá um selo; a página não informa o preço do curso, o plano Starter é gratuito.",
+        "es": "Curso introductorio de microaprendizaje que otorga una insignia; la página no indica el precio del curso, el plan Starter es gratuito."
+      },
+      "source": [
+        "https://www.skills.google/course_templates/539",
+        "https://www.skills.google/course_templates/539?locale=pt_BR",
+        "https://skills.google/subscriptions"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "hubspot-aeo-fundamentals",
+      "issuer": "HubSpot Academy",
+      "name": "AEO Fundamentals",
+      "topic": "geo-ai",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://academy.hubspot.com/courses/seo-training",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "2 h 20 min, 7 lessons",
+        "pt": "2 h 20 min, 7 aulas",
+        "es": "2 h 20 min, 7 lecciones"
+      },
+      "certificate": "certificate",
+      "validity": null,
+      "exam": null,
+      "account_needed": "free HubSpot Academy account",
+      "note": {
+        "en": "Free certification on building content that earns visibility in search and AI answer engines; page does not state validity or exam format.",
+        "pt": "Certificação gratuita sobre estratégia de conteúdo para ganhar visibilidade em buscas e em respostas de IA; a página não informa validade nem formato da prova.",
+        "es": "Certificación gratuita sobre estrategia de contenido para ganar visibilidad en búsquedas y respuestas de IA; la página no indica vigencia ni formato del examen."
+      },
+      "source": [
+        "https://academy.hubspot.com/courses/seo-training"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "microsoft-learn-get-started-ai-apps-agents-azure",
+      "issuer": "Microsoft Learn",
+      "name": "Get started with AI applications and agents on Azure",
+      "topic": "geo-ai",
+      "level": "beginner",
+      "urls": {
+        "pt": "https://learn.microsoft.com/pt-br/training/paths/get-started-ai-apps-agents/",
+        "en": "https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/",
+        "es": "https://learn.microsoft.com/es-es/training/paths/get-started-ai-apps-agents/"
+      },
+      "languages": null,
+      "duration": {
+        "en": "8 modules",
+        "pt": "8 módulos",
+        "es": "8 módulos"
+      },
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Microsoft account (optional, to save progress)",
+      "note": {
+        "en": "Developer-oriented path (prerequisite: basic computing concepts and Python) covering generative AI and agents, text analysis, speech, vision, information extraction and Foundry IQ.",
+        "pt": "Roteiro voltado a desenvolvedores (pré-requisito: conceitos básicos de computação e Python) sobre IA generativa e agentes, análise de texto, fala, visão, extração de informações e Foundry IQ.",
+        "es": "Ruta orientada a desarrolladores (requisito: conceptos básicos de informática y Python) sobre IA generativa y agentes, análisis de texto, voz, visión, extracción de información y Foundry IQ."
+      },
+      "source": [
+        "https://learn.microsoft.com/en-us/training/paths/get-started-ai-apps-agents/",
+        "https://learn.microsoft.com/pt-br/training/paths/get-started-ai-apps-agents/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "microsoft-learn-intro-generative-ai-agents",
+      "issuer": "Microsoft Learn",
+      "name": "Introduction to generative AI and agents",
+      "topic": "geo-ai",
+      "level": "beginner",
+      "urls": {
+        "pt": "https://learn.microsoft.com/pt-br/training/modules/fundamentals-generative-ai/",
+        "en": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+        "es": "https://learn.microsoft.com/es-es/training/modules/fundamentals-generative-ai/"
+      },
+      "languages": null,
+      "duration": {
+        "en": "7 units",
+        "pt": "7 unidades",
+        "es": "7 unidades"
+      },
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Microsoft account (sign in to record the module assessment pass on your profile)",
+      "note": {
+        "en": "Covers generative AI concepts, LLMs, prompt writing and AI agents; the module assessment gives a pass designation on your Learn profile, not a certificate.",
+        "pt": "Cobre conceitos de IA generativa, LLMs, escrita de prompts e agentes de IA; a avaliação do módulo dá uma designação de aprovação no perfil do Learn, não um certificado.",
+        "es": "Cubre conceptos de IA generativa, LLM, redacción de prompts y agentes de IA; la evaluación del módulo da una designación de aprobado en el perfil de Learn, no un certificado."
+      },
+      "source": [
+        "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+        "https://learn.microsoft.com/pt-br/training/modules/fundamentals-generative-ai/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "semrush-ai-visibility-essentials",
+      "issuer": "Semrush Academy",
+      "name": "AI Visibility Essentials with Semrush",
+      "topic": "geo-ai",
+      "level": "intermediate",
+      "urls": {
+        "pt": null,
+        "en": "https://academy.semrush.com/ai-seo-course",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "18 video lessons",
+        "pt": "18 videoaulas",
+        "es": "18 lecciones en video"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": null,
+      "exam": true,
+      "account_needed": "free Semrush account (sign-in)",
+      "note": {
+        "en": "Covers tracking prompts, cited sources and fixing pages AI cannot read; certification exam listed in the catalog.",
+        "pt": "Cobre rastreio de prompts, fontes citadas e correção de páginas que a IA não lê; prova de certificação listada no catálogo.",
+        "es": "Cubre seguimiento de prompts, fuentes citadas y corrección de páginas que la IA no lee; examen de certificación listado en el catálogo."
+      },
+      "source": [
+        "https://academy.semrush.com/ai-seo-course",
+        "https://academy.semrush.com/page/all-learning"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ga-201-dive-deeper",
+      "issuer": "Google (Skillshop)",
+      "name": "Dive deeper into GA data and reports (201)",
+      "topic": "analytics",
+      "level": "intermediate",
+      "urls": {
+        "pt": null,
+        "en": "https://skillshop.docebosaas.com/learn/courses/18104/dive-deeper-into-ga4-data-and-reports",
+        "es": null
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Free e-learning course designed by Analytics experts; Analytics Academy now lives on Skillshop. Language is chosen in the Skillshop interface.",
+        "pt": "Curso online gratuito criado por especialistas do Analytics; a Analytics Academy agora fica na Skillshop. O idioma é escolhido na interface da Skillshop.",
+        "es": "Curso en línea gratuito diseñado por expertos de Analytics; Analytics Academy ahora está en Skillshop. El idioma se elige en la interfaz de Skillshop."
+      },
+      "source": [
+        "https://support.google.com/analytics/answer/15068052?hl=en",
+        "https://support.google.com/analytics/answer/15440208?hl=en"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ga-101-get-started",
+      "issuer": "Google (Skillshop)",
+      "name": "Get started using Google Analytics (GA) (101)",
+      "topic": "analytics",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://skillshop.docebosaas.com/learn/courses/8108/get-started-using-google-analytics",
+        "es": null
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Free e-learning course designed by Analytics experts; Analytics Academy now lives on Skillshop. Language is chosen in the Skillshop interface.",
+        "pt": "Curso online gratuito criado por especialistas do Analytics; a Analytics Academy agora fica na Skillshop. O idioma é escolhido na interface da Skillshop.",
+        "es": "Curso en línea gratuito diseñado por expertos de Analytics; Analytics Academy ahora está en Skillshop. El idioma se elige en la interfaz de Skillshop."
+      },
+      "source": [
+        "https://support.google.com/analytics/answer/15068052?hl=en",
+        "https://support.google.com/analytics/answer/15440208?hl=en"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-analytics-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Google Analytics Certification",
+      "topic": "analytics",
+      "level": "intermediate",
+      "urls": {
+        "pt": null,
+        "en": "https://skillshop.docebosaas.com/learn/courses/14810/google-analytics-certification",
+        "es": null
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Free exam-based certification earned after the Analytics Academy courses; recertification opens 30 days before expiry.",
+        "pt": "Certificação gratuita por prova, obtida após os cursos da Analytics Academy; a recertificação abre 30 dias antes do vencimento.",
+        "es": "Certificación gratuita con examen, tras los cursos de Analytics Academy; la recertificación se abre 30 días antes del vencimiento."
+      },
+      "source": [
+        "https://support.google.com/analytics/answer/15068052?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ga-102-manage-data-reports",
+      "issuer": "Google (Skillshop)",
+      "name": "Manage GA data and learn to read reports (102)",
+      "topic": "analytics",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://skillshop.docebosaas.com/learn/courses/7538/Use%20Google%20Analytics%20for%20Your%20Business",
+        "es": null
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Free e-learning course designed by Analytics experts; Analytics Academy now lives on Skillshop. Language is chosen in the Skillshop interface.",
+        "pt": "Curso online gratuito criado por especialistas do Analytics; a Analytics Academy agora fica na Skillshop. O idioma é escolhido na interface da Skillshop.",
+        "es": "Curso en línea gratuito diseñado por expertos de Analytics; Analytics Academy ahora está en Skillshop. El idioma se elige en la interfaz de Skillshop."
+      },
+      "source": [
+        "https://support.google.com/analytics/answer/15068052?hl=en",
+        "https://support.google.com/analytics/answer/15440208?hl=en"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ga-301-use-with-other-tools",
+      "issuer": "Google (Skillshop)",
+      "name": "Use GA with other tools and data sources (301)",
+      "topic": "analytics",
+      "level": "advanced",
+      "urls": {
+        "pt": null,
+        "en": "https://skillshop.docebosaas.com/learn/courses/18105/go-further-with-advanced-features-in-google-analytics",
+        "es": null
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Free e-learning course designed by Analytics experts; Analytics Academy now lives on Skillshop. Language is chosen in the Skillshop interface.",
+        "pt": "Curso online gratuito criado por especialistas do Analytics; a Analytics Academy agora fica na Skillshop. O idioma é escolhido na interface da Skillshop.",
+        "es": "Curso en línea gratuito diseñado por expertos de Analytics; Analytics Academy ahora está en Skillshop. El idioma se elige en la interfaz de Skillshop."
+      },
+      "source": [
+        "https://support.google.com/analytics/answer/15068052?hl=en",
+        "https://support.google.com/analytics/answer/15440208?hl=en"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "sebrae-analise-de-resultados-marketing-digital",
+      "issuer": "Sebrae",
+      "name": "Análise de resultados em marketing digital",
+      "topic": "analytics",
+      "level": null,
+      "urls": {
+        "pt": "https://loja.sebrae.com.br/analise-de-resultados-em-marketing-digital-1-372000114120",
+        "en": null,
+        "es": null
+      },
+      "languages": [
+        "pt-BR"
+      ],
+      "duration": {
+        "en": "7 h",
+        "pt": "7 h",
+        "es": "7 h"
+      },
+      "certificate": "unknown",
+      "validity": null,
+      "exam": null,
+      "account_needed": "Sebrae store account (login required)",
+      "note": {
+        "en": "Listed as free in the Sebrae course catalog; certificate not mentioned on the catalog page.",
+        "pt": "Listado como gratuito no catálogo do Sebrae; o certificado não é citado na página do catálogo.",
+        "es": "Figura como gratuito en el catálogo de Sebrae; el certificado no se menciona en la página del catálogo."
+      },
+      "source": [
+        "https://loja.sebrae.com.br/analise-de-resultados-em-marketing-digital-1-372000114120",
+        "https://loja.sebrae.com.br/cursos/cursos-online"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "amazon-ads-certifications",
+      "issuer": "Amazon Ads",
+      "name": "Amazon Ads Academy certifications (successor of the Learning Console)",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://advertising.amazon.com/resources/certification",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "Exam: 60 to 90 min",
+        "pt": "Prova: 60 a 90 min",
+        "es": "Examen: 60 a 90 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 24,
+      "exam": true,
+      "account_needed": "Amazon Ads account (not confirmed on page)",
+      "note": {
+        "en": "All Amazon Ads certifications are free; failed assessments can be retaken after 24 hours; renewal needs the course modules plus the assessment again.",
+        "pt": "Todas as certificações Amazon Ads são gratuitas; quem reprova pode refazer após 24 horas; a renovação exige os módulos do curso e a prova de novo.",
+        "es": "Todas las certificaciones de Amazon Ads son gratuitas; si no apruebas puedes repetir tras 24 horas; la renovación exige los módulos del curso y el examen de nuevo."
+      },
+      "source": [
+        "https://advertising.amazon.com/academy/help",
+        "https://advertising.amazon.com/resources/certification"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-ads-apps-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Google Ads Apps Certification",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": "https://support.google.com/google-ads/answer/9702955?hl=pt-BR",
+        "en": "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "es": "https://support.google.com/google-ads/answer/9702955?hl=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "75-minute exam",
+        "pt": "Prova de 75 min",
+        "es": "Examen de 75 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Exam-based: pass mark 80%, 75 minutes, retake allowed after one day; renew yearly. Skillshop language is set in the site selector.",
+        "pt": "Baseada em prova: nota mínima de 80%, 75 minutos, nova tentativa após um dia; renovação anual. O idioma da Skillshop é escolhido no seletor do site.",
+        "es": "Con examen: nota mínima del 80%, 75 minutos, reintento tras un día; renovación anual. El idioma de Skillshop se elige en el selector del sitio."
+      },
+      "source": [
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en",
+        "https://skillshop.withgoogle.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-ads-creative-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Google Ads Creative Certification",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": "https://support.google.com/google-ads/answer/9702955?hl=pt-BR",
+        "en": "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "es": "https://support.google.com/google-ads/answer/9702955?hl=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "75-minute exam",
+        "pt": "Prova de 75 min",
+        "es": "Examen de 75 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Exam-based: pass mark 80%, 75 minutes, retake allowed after one day; renew yearly. Skillshop language is set in the site selector.",
+        "pt": "Baseada em prova: nota mínima de 80%, 75 minutos, nova tentativa após um dia; renovação anual. O idioma da Skillshop é escolhido no seletor do site.",
+        "es": "Con examen: nota mínima del 80%, 75 minutos, reintento tras un día; renovación anual. El idioma de Skillshop se elige en el selector del sitio."
+      },
+      "source": [
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en",
+        "https://skillshop.withgoogle.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-ads-display-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Google Ads Display Certification",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": "https://support.google.com/google-ads/answer/9702955?hl=pt-BR",
+        "en": "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "es": "https://support.google.com/google-ads/answer/9702955?hl=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "75-minute exam",
+        "pt": "Prova de 75 min",
+        "es": "Examen de 75 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Exam-based: pass mark 80%, 75 minutes, retake allowed after one day; renew yearly. Skillshop language is set in the site selector.",
+        "pt": "Baseada em prova: nota mínima de 80%, 75 minutos, nova tentativa após um dia; renovação anual. O idioma da Skillshop é escolhido no seletor do site.",
+        "es": "Con examen: nota mínima del 80%, 75 minutos, reintento tras un día; renovación anual. El idioma de Skillshop se elige en el selector del sitio."
+      },
+      "source": [
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en",
+        "https://skillshop.withgoogle.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-ads-measurement-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Google Ads Measurement Certification",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": "https://support.google.com/google-ads/answer/9702955?hl=pt-BR",
+        "en": "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "es": "https://support.google.com/google-ads/answer/9702955?hl=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "75-minute exam",
+        "pt": "Prova de 75 min",
+        "es": "Examen de 75 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Exam-based: pass mark 80%, 75 minutes, retake allowed after one day; renew yearly. Skillshop language is set in the site selector.",
+        "pt": "Baseada em prova: nota mínima de 80%, 75 minutos, nova tentativa após um dia; renovação anual. O idioma da Skillshop é escolhido no seletor do site.",
+        "es": "Con examen: nota mínima del 80%, 75 minutos, reintento tras un día; renovación anual. El idioma de Skillshop se elige en el selector del sitio."
+      },
+      "source": [
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en",
+        "https://skillshop.withgoogle.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-ads-search-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Google Ads Search Certification",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": "https://support.google.com/google-ads/answer/9702955?hl=pt-BR",
+        "en": "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "es": "https://support.google.com/google-ads/answer/9702955?hl=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "75-minute exam",
+        "pt": "Prova de 75 min",
+        "es": "Examen de 75 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Exam-based: pass mark 80%, 75 minutes, retake allowed after one day; renew yearly. Skillshop language is set in the site selector.",
+        "pt": "Baseada em prova: nota mínima de 80%, 75 minutos, nova tentativa após um dia; renovação anual. O idioma da Skillshop é escolhido no seletor do site.",
+        "es": "Con examen: nota mínima del 80%, 75 minutos, reintento tras un día; renovación anual. El idioma de Skillshop se elige en el selector del sitio."
+      },
+      "source": [
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en",
+        "https://skillshop.withgoogle.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-ads-video-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Google Ads Video Certification",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": "https://support.google.com/google-ads/answer/9702955?hl=pt-BR",
+        "en": "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "es": "https://support.google.com/google-ads/answer/9702955?hl=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "75-minute exam",
+        "pt": "Prova de 75 min",
+        "es": "Examen de 75 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Exam-based: pass mark 80%, 75 minutes, retake allowed after one day; renew yearly. Skillshop language is set in the site selector.",
+        "pt": "Baseada em prova: nota mínima de 80%, 75 minutos, nova tentativa após um dia; renovação anual. O idioma da Skillshop é escolhido no seletor do site.",
+        "es": "Con examen: nota mínima del 80%, 75 minutos, reintento tras un día; renovación anual. El idioma de Skillshop se elige en el selector del sitio."
+      },
+      "source": [
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en",
+        "https://skillshop.withgoogle.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "google-ads-shopping-certification",
+      "issuer": "Google (Skillshop)",
+      "name": "Shopping Ads Certification",
+      "topic": "ads",
+      "level": null,
+      "urls": {
+        "pt": "https://support.google.com/google-ads/answer/9702955?hl=pt-BR",
+        "en": "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "es": "https://support.google.com/google-ads/answer/9702955?hl=es"
+      },
+      "languages": null,
+      "duration": {
+        "en": "75-minute exam",
+        "pt": "Prova de 75 min",
+        "es": "Examen de 75 min"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 12,
+      "exam": true,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Exam-based: pass mark 80%, 75 minutes, retake allowed after one day; renew yearly. Skillshop language is set in the site selector.",
+        "pt": "Baseada em prova: nota mínima de 80%, 75 minutos, nova tentativa após um dia; renovação anual. O idioma da Skillshop é escolhido no seletor do site.",
+        "es": "Con examen: nota mínima del 80%, 75 minutos, reintento tras un día; renovación anual. El idioma de Skillshop se elige en el selector del sitio."
+      },
+      "source": [
+        "https://support.google.com/google-ads/answer/9702955?hl=en",
+        "https://support.google.com/skillshop/answer/7378254?hl=en",
+        "https://skillshop.withgoogle.com/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "linkedin-marketing-academy-courses",
+      "issuer": "LinkedIn",
+      "name": "LinkedIn Marketing Academy (formerly Marketing Labs): courses",
+      "topic": "social",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://business.linkedin.com/advertise/ads/marketing-academy",
+        "es": null
+      },
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "ja",
+        "pt",
+        "es",
+        "zh-Hans"
+      ],
+      "duration": null,
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "LinkedIn profile",
+      "note": {
+        "en": "Free online courses on LinkedIn advertising, self-paced; the help page lists the 7 languages. LinkedIn certifications exist (exam) but their cost and expiry were not stated on the pages read.",
+        "pt": "Cursos online gratuitos sobre anúncios no LinkedIn, no seu ritmo; a página de ajuda lista 7 idiomas. As certificações existem (com prova), mas custo e validade não constam nas páginas lidas.",
+        "es": "Cursos en línea gratuitos sobre publicidad en LinkedIn, a tu ritmo; la página de ayuda lista 7 idiomas. Existen certificaciones (con examen), pero su costo y vigencia no constan en las páginas leídas."
+      },
+      "source": [
+        "https://www.linkedin.com/help/lms/answer/a448491",
+        "https://business.linkedin.com/advertise/ads/marketing-academy"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "meta-blueprint-free-courses",
+      "issuer": "Meta",
+      "name": "Cursos online gratuitos do Facebook e do Instagram (Meta Blueprint)",
+      "topic": "social",
+      "level": null,
+      "urls": {
+        "pt": "https://www.facebook.com/business/learn/courses",
+        "en": "https://www.facebook.com/business/learn/courses?locale=en_US",
+        "es": "https://www.facebook.com/business/learn/courses?locale=es_LA"
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": null,
+      "note": {
+        "en": "Free self-paced Meta Blueprint courses (WhatsApp Business, Business Suite, Instagram engagement, shops, data and privacy); the page lists no duration or level.",
+        "pt": "Cursos gratuitos do Meta Blueprint no seu ritmo (WhatsApp Business, Meta Business Suite, engajamento no Instagram, lojas, dados e privacidade); a página não informa duração nem nível.",
+        "es": "Cursos gratuitos de Meta Blueprint a tu ritmo (WhatsApp Business, Meta Business Suite, engagement en Instagram, tiendas, datos y privacidad); la página no indica duración ni nivel."
+      },
+      "source": [
+        "https://www.facebook.com/business/learn/courses",
+        "https://www.facebook.com/business/learn",
+        "https://www.facebook.com/business/learn/courses?locale=en_US",
+        "https://www.facebook.com/business/learn/courses?locale=es_LA",
+        "https://www.facebook.com/business/learn/courses?locale=en_US",
+        "https://www.facebook.com/business/learn/courses?locale=es_LA"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "pinterest-academy",
+      "issuer": "Pinterest",
+      "name": "Pinterest Academy",
+      "topic": "social",
+      "level": null,
+      "urls": {
+        "pt": "https://business.pinterest.com/pt-br/pinterest-academy/",
+        "en": "https://business.pinterest.com/en/pinterest-academy",
+        "es": "https://business.pinterest.com/es/pinterest-academy/"
+      },
+      "languages": null,
+      "duration": {
+        "en": "About 3 h for all courses (10 to 20 min each)",
+        "pt": "Cerca de 3 h no total (10 a 20 min cada curso)",
+        "es": "Unas 3 h en total (10 a 20 min cada curso)"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": true,
+      "account_needed": "Pinterest personal or business account",
+      "note": {
+        "en": "Free e-learning courses on planning, creating and optimizing campaigns; finish a course collection and its quiz to earn a skills badge (e.g. Advertising Essentials, Performance Essentials).",
+        "pt": "Cursos gratuitos sobre planejar, criar e otimizar campanhas; conclua a coleção de cursos e o quiz para ganhar um selo de habilidade (ex.: Performance Essentials).",
+        "es": "Cursos gratuitos para planificar, crear y optimizar campañas; completa la colección de cursos y su cuestionario para obtener una insignia de habilidades."
+      },
+      "source": [
+        "https://business.pinterest.com/en/pinterest-academy",
+        "https://business.pinterest.com/pt-br/pinterest-academy/",
+        "https://business.pinterest.com/es/pinterest-academy/",
+        "https://business.pinterest.com/es/pinterest-academy/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "sebrae-marketing-digital-e-redes-sociais",
+      "issuer": "Sebrae",
+      "name": "Marketing digital e redes sociais",
+      "topic": "social",
+      "level": null,
+      "urls": {
+        "pt": "https://loja.sebrae.com.br/marketing-digital-e-redes-sociais-1-372000114127",
+        "en": null,
+        "es": null
+      },
+      "languages": [
+        "pt-BR"
+      ],
+      "duration": {
+        "en": "7 h",
+        "pt": "7 h",
+        "es": "7 h"
+      },
+      "certificate": "unknown",
+      "validity": null,
+      "exam": null,
+      "account_needed": "Sebrae store account (login required)",
+      "note": {
+        "en": "Listed as free in the Sebrae course catalog; certificate not mentioned on the catalog page.",
+        "pt": "Listado como gratuito no catálogo do Sebrae; o certificado não é citado na página do catálogo.",
+        "es": "Figura como gratuito en el catálogo de Sebrae; el certificado no se menciona en la página del catálogo."
+      },
+      "source": [
+        "https://loja.sebrae.com.br/marketing-digital-e-redes-sociais-1-372000114127",
+        "https://loja.sebrae.com.br/cursos/cursos-online"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "tiktok-academy-courses",
+      "issuer": "TikTok for Business",
+      "name": "TikTok Academy",
+      "topic": "social",
+      "level": null,
+      "urls": {
+        "pt": "https://ads.tiktok.com/business/pt-BR/academy",
+        "en": "https://ads.tiktok.com/business/en/academy",
+        "es": "https://ads.tiktok.com/business/es/academy"
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": null,
+      "note": {
+        "en": "Free on-demand courses, videos and webinars in guided learning paths (creative, performance, measurement); self-paced.",
+        "pt": "Cursos sob demanda, vídeos e webinars gratuitos em trilhas guiadas (criativo, performance, mensuração), no seu ritmo.",
+        "es": "Cursos bajo demanda, videos y webinars gratuitos en rutas guiadas (creatividad, rendimiento, medición), a tu ritmo."
+      },
+      "source": [
+        "https://ads.tiktok.com/business/en/academy",
+        "https://ads.tiktok.com/business/pt-BR/academy",
+        "https://ads.tiktok.com/business/es/academy",
+        "https://ads.tiktok.com/business/pt-BR/academy",
+        "https://ads.tiktok.com/business/es/academy"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "x-ads-academy",
+      "issuer": "X",
+      "name": "X Ads Academy",
+      "topic": "social",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://www.xadsacademy.com/student/page/1506733-faqs",
+        "es": null
+      },
+      "languages": null,
+      "duration": null,
+      "certificate": "badge",
+      "validity": null,
+      "exam": true,
+      "account_needed": null,
+      "note": {
+        "en": "Free self-paced courses; a digital badge needs an assessment score of 80% or higher, with unlimited attempts. The FAQ says a badge stays valid while the coursework is current and a major course update may require passing again.",
+        "pt": "Cursos gratuitos no seu ritmo; o selo digital exige nota de 80% ou mais, com tentativas ilimitadas. A FAQ diz que o selo vale enquanto o conteúdo estiver atual e que uma atualização grande do curso pode exigir nova aprovação.",
+        "es": "Cursos gratuitos a tu ritmo; la insignia digital exige 80% o más, con intentos ilimitados. Las preguntas frecuentes dicen que la insignia vale mientras el contenido esté vigente y que una actualización grande del curso puede exigir aprobar de nuevo."
+      },
+      "source": [
+        "https://www.xadsacademy.com/student/page/1506733-faqs"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "ahrefs-blogging-for-business",
+      "issuer": "Ahrefs Academy",
+      "name": "Blogging for Business",
+      "topic": "content",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://ahrefs.com/academy/blogging-for-business",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "4 h 56 min, 40 lessons",
+        "pt": "4 h 56 min, 40 aulas",
+        "es": "4 h 56 min, 40 lecciones"
+      },
+      "certificate": "none",
+      "validity": null,
+      "exam": false,
+      "account_needed": "none (page says no sign-up required)",
+      "note": {
+        "en": "Free course on starting and growing a blog and turning readers into customers.",
+        "pt": "Curso gratuito sobre criar e fazer crescer um blog e transformar leitores em clientes.",
+        "es": "Curso gratuito sobre crear y hacer crecer un blog y convertir lectores en clientes."
+      },
+      "source": [
+        "https://ahrefs.com/academy/blogging-for-business"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "anthropic-ai-fluency-creative-work",
+      "issuer": "Anthropic Academy",
+      "name": "AI Fluency for creative work",
+      "topic": "content",
+      "level": null,
+      "urls": {
+        "pt": null,
+        "en": "https://academy.claude.com/courses/ai-fluency-for-creative-work",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "About 5 h, 8 lessons",
+        "pt": "Cerca de 5 h, 8 aulas",
+        "es": "Unas 5 h, 8 lecciones"
+      },
+      "certificate": "unknown",
+      "validity": null,
+      "exam": true,
+      "account_needed": "Claude Academy account",
+      "note": {
+        "en": "Page labels it a Free course for makers, ending with a documented AI use policy; no badge or certificate is mentioned.",
+        "pt": "A página o rotula como curso gratuito para criadores, terminando com uma política de uso de IA documentada; selo ou certificado não são citados.",
+        "es": "La página lo etiqueta como curso gratuito para creadores, y termina con una política de uso de IA documentada; no menciona insignia ni certificado."
+      },
+      "source": [
+        "https://academy.claude.com/courses/ai-fluency-for-creative-work",
+        "https://academy.claude.com/courses"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "semrush-content-marketing-essentials",
+      "issuer": "Semrush Academy",
+      "name": "Content Marketing Essentials for SEO and AI Search with Semrush",
+      "topic": "content",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://academy.semrush.com/content-marketing-course",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "15 video lessons",
+        "pt": "15 videoaulas",
+        "es": "15 lecciones en video"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": null,
+      "exam": true,
+      "account_needed": "free Semrush account (sign-in)",
+      "note": {
+        "en": "Topic clusters, briefs and content that AI platforms cite; certification exam listed in the catalog.",
+        "pt": "Clusters de tópicos, briefings e conteúdo citado por plataformas de IA; prova de certificação listada no catálogo.",
+        "es": "Clusters de temas, briefs y contenido citado por plataformas de IA; examen de certificación listado en el catálogo."
+      },
+      "source": [
+        "https://academy.semrush.com/content-marketing-course",
+        "https://academy.semrush.com/page/all-learning"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "fundamentals-of-digital-marketing",
+      "issuer": "Google (Skillshop)",
+      "name": "Fundamentals of Digital Marketing",
+      "topic": "digital-marketing",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://skillshop.exceedlms.com/student/collection/1830706?locale=en-GB",
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "40 h, 17 modules",
+        "pt": "40 h, 17 módulos",
+        "es": "40 h, 17 módulos"
+      },
+      "certificate": "badge",
+      "validity": null,
+      "exam": false,
+      "account_needed": "Skillshop account (Google account)",
+      "note": {
+        "en": "Replaces the retired Digital Garage course; no final assessment, you get a digital badge after completing all activities. On the pt-BR page the interface is Portuguese but course content is in English.",
+        "pt": "Substitui o curso aposentado do Digital Garage; sem prova final, você recebe um selo digital ao concluir todas as atividades. Na página pt-BR a interface está em português, mas o conteúdo do curso está em inglês.",
+        "es": "Sustituye al curso retirado de Digital Garage; sin examen final, recibes una insignia digital al completar todas las actividades. En la página pt-BR la interfaz está en portugués, pero el contenido del curso está en inglés."
+      },
+      "source": [
+        "https://skillshop.exceedlms.com/student/collection/1830706?locale=pt-BR",
+        "https://support.google.com/skillshop/answer/18072892?hl=en",
+        "https://grow.google/intl/uk/courses-and-tools/"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "hubspot-digital-marketing",
+      "issuer": "HubSpot Academy",
+      "name": "Digital Marketing Certification Course: Get Certified in Digital Marketing",
+      "topic": "digital-marketing",
+      "level": "beginner",
+      "urls": {
+        "pt": null,
+        "en": "https://academy.hubspot.com/courses/digital-marketing",
+        "es": "https://app.hubspot.com/academy/public/es/courses/digital-marketing"
+      },
+      "languages": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "ja"
+      ],
+      "duration": {
+        "en": "3 h 24 min, 10 lessons",
+        "pt": "3 h 24 min, 10 aulas",
+        "es": "3 h 24 min, 10 lecciones"
+      },
+      "certificate": "certificate",
+      "validity": 24,
+      "exam": null,
+      "account_needed": "free HubSpot Academy account",
+      "note": {
+        "en": "Covers SEO, social and email basics; a Portuguese version is not listed on the course page.",
+        "pt": "Cobre noções de SEO, redes sociais e e-mail; a página do curso não lista versão em português.",
+        "es": "Cubre nociones de SEO, redes sociales y correo; la página del curso no lista versión en portugués."
+      },
+      "source": [
+        "https://academy.hubspot.com/courses/digital-marketing",
+        "https://knowledge.hubspot.com/help-and-resources/how-long-does-my-certification-badge-last"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "hubspot-inbound",
+      "issuer": "HubSpot Academy",
+      "name": "Inbound Certification Course: Attract, Engage, and Delight Your Customers",
+      "topic": "digital-marketing",
+      "level": "beginner",
+      "urls": {
+        "pt": "https://app.hubspot.com/academy/public/pt/courses/inbound",
+        "en": "https://academy.hubspot.com/courses/inbound",
+        "es": "https://app.hubspot.com/academy/public/es/courses/inbound"
+      },
+      "languages": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "ja",
+        "pt"
+      ],
+      "duration": {
+        "en": "2 h 45 min, 7 lessons",
+        "pt": "2 h 45 min, 7 aulas",
+        "es": "2 h 45 min, 7 lecciones"
+      },
+      "certificate": "certificate-after-exam",
+      "validity": 24,
+      "exam": true,
+      "account_needed": "free HubSpot Academy account",
+      "note": {
+        "en": "Final exam is the only requirement for certification; page gives no exam length or passing score.",
+        "pt": "A prova final é o único requisito da certificação; a página não informa a duração da prova nem a nota mínima.",
+        "es": "El examen final es el único requisito de la certificación; la página no indica la duración del examen ni la nota mínima."
+      },
+      "source": [
+        "https://academy.hubspot.com/courses/inbound",
+        "https://academy.hubspot.com/pt/courses/inbound",
+        "https://knowledge.hubspot.com/help-and-resources/how-long-does-my-certification-badge-last"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "rdstation-certificacao-rd-marketing",
+      "issuer": "RD Station",
+      "name": "Certificação RD Marketing",
+      "topic": "digital-marketing",
+      "level": "beginner",
+      "urls": {
+        "pt": "https://university.rdstation.com/course/certificacao-rd-marketing",
+        "en": null,
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "2 h 30 min, 25 lessons",
+        "pt": "2 h 30 min, 25 aulas",
+        "es": "2 h 30 min, 25 lecciones"
+      },
+      "certificate": "certificate",
+      "validity": null,
+      "exam": null,
+      "account_needed": "free Universidade RD account",
+      "note": {
+        "en": "FAQ says the course is 100% free with a completion certificate; it teaches the RD Marketing automation tool.",
+        "pt": "O FAQ diz que o curso é 100% gratuito com certificado de conclusão; ensina a ferramenta de automação RD Marketing.",
+        "es": "El FAQ dice que el curso es 100% gratuito con certificado de finalización; enseña la herramienta de automatización RD Marketing."
+      },
+      "source": [
+        "https://university.rdstation.com/course/certificacao-rd-marketing"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "rdstation-marketing-digital-gratuito",
+      "issuer": "RD Station",
+      "name": "Curso de Marketing Digital Gratuito",
+      "topic": "digital-marketing",
+      "level": "beginner",
+      "urls": {
+        "pt": "https://university.rdstation.com/course/curso-de-marketing-digital-gratuito",
+        "en": null,
+        "es": null
+      },
+      "languages": null,
+      "duration": {
+        "en": "3 h, 56 lessons",
+        "pt": "3 h, 56 aulas",
+        "es": "3 h, 56 lecciones"
+      },
+      "certificate": "certificate",
+      "validity": null,
+      "exam": null,
+      "account_needed": "free Universidade RD account",
+      "note": {
+        "en": "Page offers a completion certificate; a paid annual plan exists on the same page but is not needed for this course.",
+        "pt": "A página oferece certificado de conclusão; há um plano anual pago na mesma página, mas não é necessário para este curso.",
+        "es": "La página ofrece certificado de finalización; hay un plan anual de pago en la misma página, pero no se necesita para este curso."
+      },
+      "source": [
+        "https://university.rdstation.com/course/curso-de-marketing-digital-gratuito"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "sebrae-marketing-digital-primeiros-passos",
+      "issuer": "Sebrae",
+      "name": "Marketing digital para sua empresa: primeiros passos",
+      "topic": "digital-marketing",
+      "level": null,
+      "urls": {
+        "pt": "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-primeiros-passos-1-372000031607",
+        "en": null,
+        "es": null
+      },
+      "languages": [
+        "pt-BR"
+      ],
+      "duration": {
+        "en": "9 h",
+        "pt": "9 h",
+        "es": "9 h"
+      },
+      "certificate": "unknown",
+      "validity": null,
+      "exam": null,
+      "account_needed": "Sebrae store account (login required)",
+      "note": {
+        "en": "Covers digital marketing basics for MEI and future entrepreneurs, including Google Business Profile and SEO basics; enrollment requires calling 0800 570 0800.",
+        "pt": "Fundamentos de marketing digital para MEI e futuros empresários, com Perfil da Empresa no Google e noções de SEO; a matrícula exige contato pelo 0800 570 0800.",
+        "es": "Fundamentos de marketing digital para MEI y futuros empresarios, con Perfil de Empresa de Google y nociones de SEO; la inscripción requiere llamar al 0800 570 0800."
+      },
+      "source": [
+        "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-primeiros-passos-1-372000031607",
+        "https://loja.sebrae.com.br/cursos/cursos-online"
+      ],
+      "checked": "2026-12-18"
+    },
+    {
+      "id": "sebrae-marketing-digital-estrategias-clientes",
+      "issuer": "Sebrae",
+      "name": "Marketing digital: estratégias e aplicações para conquistar clientes",
+      "topic": "digital-marketing",
+      "level": null,
+      "urls": {
+        "pt": "https://loja.sebrae.com.br/marketing-digital-estrategias-e-praticas-para-conquistar-clientes-1-372000110038",
+        "en": null,
+        "es": null
+      },
+      "languages": [
+        "pt-BR"
+      ],
+      "duration": {
+        "en": "8 h",
+        "pt": "8 h",
+        "es": "8 h"
+      },
+      "certificate": "unknown",
+      "validity": null,
+      "exam": null,
+      "account_needed": "Sebrae store account (login required)",
+      "note": {
+        "en": "Listed as free in the Sebrae course catalog; certificate not mentioned on the catalog page.",
+        "pt": "Listado como gratuito no catálogo do Sebrae; o certificado não é citado na página do catálogo.",
+        "es": "Figura como gratuito en el catálogo de Sebrae; el certificado no se menciona en la página del catálogo."
+      },
+      "source": [
+        "https://loja.sebrae.com.br/marketing-digital-estrategias-e-praticas-para-conquistar-clientes-1-372000110038",
+        "https://loja.sebrae.com.br/cursos/cursos-online"
+      ],
+      "checked": "2026-12-18"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Google Digital Garage (Fundamentals of Digital Marketing, legacy platform)",
+      "issuer": "Google",
+      "reason": {
+        "en": "Digital Garage platform was retired: users were notified Feb 6 and Mar 4, 2025 and it went permanently offline; replaced by the Skillshop course.",
+        "pt": "A plataforma Digital Garage foi aposentada: avisos em 6/fev e 4/mar de 2025 e saiu do ar; substituída pelo curso da Skillshop.",
+        "es": "La plataforma Digital Garage fue retirada: avisos el 6 de feb y el 4 de mar de 2025 y quedó fuera de línea; reemplazada por el curso de Skillshop."
+      },
+      "source": "https://support.google.com/skillshop/answer/18076324?hl=en"
+    },
+    {
+      "name": "Google Digital Marketing & E-commerce Certificate",
+      "issuer": "Grow with Google / Coursera",
+      "reason": {
+        "en": "Delivered on Coursera as a paid subscription (US$49/month after trial per page).",
+        "pt": "Oferecido na Coursera por assinatura paga (US$ 49/mês após teste, segundo a página).",
+        "es": "Se ofrece en Coursera con suscripción de pago (US$49/mes tras la prueba, según la página)."
+      },
+      "source": "https://grow.google/digitalmarketing/"
+    },
+    {
+      "name": "Google AI Essentials / Google AI Professional Certificate",
+      "issuer": "Grow with Google / Coursera",
+      "reason": {
+        "en": "Hosted on Coursera; the official page does not state it is free (professional certificate bundled with paid plan terms), so it cannot be confirmed as free.",
+        "pt": "Hospedado na Coursera; a página oficial não diz que é gratuito, então não dá para confirmar gratuidade.",
+        "es": "Alojado en Coursera; la página oficial no indica que sea gratuito, por lo que no se puede confirmar la gratuidad."
+      },
+      "source": "https://grow.google/intl/si/ai"
+    },
+    {
+      "name": "Google Ads Professional certifications (Search, Display, Video)",
+      "issuer": "Google (Skillshop)",
+      "reason": {
+        "en": "Not publicly available since 2024 and the help page says these exams will require a fee in the future.",
+        "pt": "Não disponíveis publicamente desde 2024 e a página de ajuda diz que as provas terão taxa no futuro.",
+        "es": "No disponibles públicamente desde 2024 y la ayuda indica que los exámenes tendrán un costo en el futuro."
+      },
+      "source": "https://support.google.com/skillshop/answer/14741235?hl=en"
+    },
+    {
+      "name": "Google Search Central SEO learning resources (SEO Starter Guide, Search Console videos)",
+      "issuer": "Google Search Central",
+      "reason": {
+        "en": "Documentation and videos only: the official hub names no course, certificate or structured training program.",
+        "pt": "Apenas documentação e vídeos: o hub oficial não cita curso, certificado ou trilha estruturada.",
+        "es": "Solo documentación y videos: el sitio oficial no menciona curso, certificado ni programa estructurado."
+      },
+      "source": "https://developers.google.com/search"
+    },
+    {
+      "name": "Google Prompting Essentials",
+      "issuer": "Grow with Google / Coursera",
+      "reason": {
+        "en": "Not listed on the official Grow with Google AI page, so it could not be verified as free.",
+        "pt": "Não aparece na página oficial de IA do Grow with Google; gratuidade não conferível.",
+        "es": "No aparece en la página oficial de IA de Grow with Google; gratuidad no verificable."
+      },
+      "source": "https://grow.google/intl/si/ai"
+    },
+    {
+      "name": "Bing Webmaster Tools training",
+      "issuer": "Microsoft Bing",
+      "reason": {
+        "en": "No official course exists; the official Bing Webmaster Tools page is a help and how-to center (documentation) with no course or training mentioned.",
+        "pt": "Não há curso oficial; a página oficial do Bing Webmaster Tools é uma central de ajuda e how-to (documentação), sem curso ou treinamento.",
+        "es": "No existe un curso oficial; la página oficial de Bing Webmaster Tools es un centro de ayuda y how-to (documentación), sin curso ni capacitación."
+      },
+      "source": "https://support.microsoft.com/en-us/bing/help-with-bing-webmaster-tools"
+    },
+    {
+      "name": "Microsoft Clarity training",
+      "issuer": "Microsoft Clarity",
+      "reason": {
+        "en": "No official course or certification found; Clarity offers documentation, a short video, a blog and a demo only.",
+        "pt": "Nenhum curso ou certificação oficial encontrado; o Clarity oferece apenas documentação, um vídeo curto, blog e demo.",
+        "es": "No se encontró curso ni certificación oficial; Clarity ofrece solo documentación, un video corto, blog y demo."
+      },
+      "source": "https://learn.microsoft.com/en-us/clarity/"
+    },
+    {
+      "name": "Microsoft Advertising Learning Lab and certifications (Search, Display & Video, Retail)",
+      "issuer": "Microsoft Advertising",
+      "reason": {
+        "en": "Official pages describe learning paths and badges but do not state cost, exam fee, validity or languages of the courses, so free status cannot be confirmed; sign-in is required.",
+        "pt": "As páginas oficiais descrevem trilhas e badges, mas não informam custo, taxa de prova, validade nem idiomas dos cursos; gratuidade não confirmável; exige login.",
+        "es": "Las páginas oficiales describen rutas e insignias, pero no indican costo, tarifa del examen, vigencia ni idiomas de los cursos; gratuidad no confirmable; requiere inicio de sesión."
+      },
+      "source": "https://about.ads.microsoft.com/en/resources/training-certification/learning-lab"
+    },
+    {
+      "name": "Microsoft Certified: Azure AI Fundamentals (exam AI-901, replaces AI-900)",
+      "issuer": "Microsoft Learn",
+      "reason": {
+        "en": "Certification requires a paid proctored exam (price set by country); the page also lists no learning path for it. Only the free Learn content above is included.",
+        "pt": "A certificação exige prova supervisionada paga (preço por país); a página também não lista trilha de estudo. Só o conteúdo gratuito do Learn acima entra.",
+        "es": "La certificación exige un examen supervisado de pago (precio según país); la página tampoco lista ruta de estudio. Solo entra el contenido gratuito de Learn indicado arriba."
+      },
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/"
+    },
+    {
+      "name": "AI Skills Navigator",
+      "issuer": "Microsoft",
+      "reason": {
+        "en": "Official post does not state cost or languages and its certifications (AI Transformation Leader, AI Business Professional) are exam credentials with no free status confirmed.",
+        "pt": "O post oficial não informa custo nem idiomas e as certificações (AI Transformation Leader, AI Business Professional) são credenciais com prova, sem gratuidade confirmada.",
+        "es": "La publicación oficial no indica costo ni idiomas y sus certificaciones (AI Transformation Leader, AI Business Professional) son credenciales con examen, sin gratuidad confirmada."
+      },
+      "source": "https://techcommunity.microsoft.com/t5/the-skills-hub-blog/what-s-new-in-ai-skills-navigator-april-2026/ba-p/4511273"
+    },
+    {
+      "name": "Meta Certified (Digital Marketing Associate, Media Buying, Media Planning, Creative Strategy, Marketing Science)",
+      "issuer": "Meta",
+      "reason": {
+        "en": "Certification requires a paid online exam; the official page read does not state the fee.",
+        "pt": "A certificação exige prova online paga; a página oficial lida não informa o valor.",
+        "es": "La certificación exige un examen en línea de pago; la página oficial leída no indica el precio."
+      },
+      "source": "https://www.facebook.com/business/learn/certification"
+    },
+    {
+      "name": "TikTok Certification",
+      "issuer": "TikTok for Business",
+      "reason": {
+        "en": "Proctored 2-hour exam via an external testing platform; the official page does not say it is free, so cost is not confirmed.",
+        "pt": "Prova supervisionada de 2 horas em plataforma externa; a página oficial não diz que é gratuita, então o custo não está confirmado.",
+        "es": "Examen supervisado de 2 horas en plataforma externa; la página oficial no dice que sea gratis, el costo no está confirmado."
+      },
+      "source": "https://ads.tiktok.com/business/en/academy/certification"
+    },
+    {
+      "name": "LinkedIn Marketing Academy certifications",
+      "issuer": "LinkedIn",
+      "reason": {
+        "en": "Exam cost and validity are not stated on the official pages read.",
+        "pt": "Custo da prova e validade não aparecem nas páginas oficiais lidas.",
+        "es": "El costo del examen y la validez no aparecen en las páginas oficiales leídas."
+      },
+      "source": "https://business.linkedin.com/advertise/ads/marketing-academy"
+    },
+    {
+      "name": "Pinterest Media Buyer Certification",
+      "issuer": "Pinterest",
+      "reason": {
+        "en": "Exam-based; the official Academy page does not state the fee or validity, so free cost is not confirmed.",
+        "pt": "Baseada em prova; a página oficial do Academy não informa taxa nem validade, então a gratuidade não está confirmada.",
+        "es": "Basada en examen; la página oficial de Academy no indica tarifa ni vigencia, la gratuidad no está confirmada."
+      },
+      "source": "https://business.pinterest.com/en/pinterest-academy"
+    },
+    {
+      "name": "X Flight School",
+      "issuer": "X (Twitter)",
+      "reason": {
+        "en": "No longer available: its domain does not resolve. X now publishes X Ads Academy, listed above.",
+        "pt": "Não está mais disponível: o domínio não responde. O X publica hoje a X Ads Academy, listada acima.",
+        "es": "Ya no está disponible: el dominio no responde. X publica ahora X Ads Academy, listada arriba."
+      },
+      "source": "https://www.xadsacademy.com/student/page/1506733-faqs"
+    },
+    {
+      "name": "Snap Focus / Snapchat Ads certification",
+      "issuer": "Snap",
+      "reason": {
+        "en": "Could not be confirmed on an official page: the Business Help page loaded with a CSS error and the Snap learning URL redirected to a YouTube channel.",
+        "pt": "Não foi possível confirmar em página oficial: a página de ajuda do Snapchat carregou com erro e a URL de aprendizado redirecionou para um canal do YouTube.",
+        "es": "No se pudo confirmar en página oficial: la página de ayuda cargó con error y la URL de aprendizaje redirigió a un canal de YouTube."
+      },
+      "source": "https://businesshelp.snapchat.com/s/article/snap-focus"
+    },
+    {
+      "name": "YouTube Creator Academy",
+      "issuer": "YouTube",
+      "reason": {
+        "en": "creatoracademy.youtube.com redirects to the YouTube Creators channel; no course list or certificate could be read, so it is not conferível.",
+        "pt": "creatoracademy.youtube.com redireciona para o canal YouTube Creators; não foi possível ler lista de cursos nem certificado, então não é conferível.",
+        "es": "creatoracademy.youtube.com redirige al canal YouTube Creators; no se pudo leer lista de cursos ni certificado, no es verificable."
+      },
+      "source": "https://creatoracademy.youtube.com/"
+    },
+    {
+      "name": "SEO Certification",
+      "issuer": "HubSpot Academy",
+      "reason": {
+        "en": "The former HubSpot SEO certification is no longer offered at its address, which now hosts AEO Fundamentals (listed above).",
+        "pt": "A antiga certificação de SEO da HubSpot não é mais oferecida no seu endereço, que hoje abriga o AEO Fundamentals (listado acima).",
+        "es": "La antigua certificación de SEO de HubSpot ya no se ofrece en su dirección, que hoy aloja AEO Fundamentals (listado arriba)."
+      },
+      "source": "https://academy.hubspot.com/courses/seo-training"
+    },
+    {
+      "name": "Content Marketing, Social Media Marketing and Email Marketing certifications",
+      "issuer": "HubSpot Academy",
+      "reason": {
+        "en": "Course pages did not expose price, duration or languages in the text read on the check date (the pages render by script), so they could not be confirmed.",
+        "pt": "As páginas dos cursos não exibiram preço, duração nem idiomas no texto lido na data da conferência (as páginas são montadas por script), então não foi possível confirmar.",
+        "es": "Las páginas de los cursos no mostraron precio, duración ni idiomas en el texto leído en la fecha de verificación (las páginas se generan por script), por lo que no se pudo confirmar."
+      },
+      "source": "https://academy.hubspot.com/courses/content-marketing"
+    },
+    {
+      "name": "AI for SEO training and other Yoast courses",
+      "issuer": "Yoast SEO Academy",
+      "reason": {
+        "en": "Only five courses are free; the others (AI for SEO, Local SEO, Ecommerce, etc.) require the Premium plan at 118.80 USD per year.",
+        "pt": "Só cinco cursos são gratuitos; os demais (AI for SEO, Local SEO, Ecommerce etc.) exigem o plano Premium de 118,80 dólares por ano.",
+        "es": "Solo cinco cursos son gratuitos; los demás (AI for SEO, Local SEO, Ecommerce, etc.) exigen el plan Premium de 118,80 dólares al año."
+      },
+      "source": "https://yoast.com/academy/"
+    },
+    {
+      "name": "Wix SEO course and Learning Hub",
+      "issuer": "Wix",
+      "reason": {
+        "en": "The official course page did not render, so cost and certificate could not be confirmed.",
+        "pt": "A página oficial do curso não carregou, então custo e certificado não puderam ser confirmados.",
+        "es": "La página oficial del curso no cargó, así que no se pudieron confirmar el costo ni el certificado."
+      },
+      "source": "https://www.wix.com/seo/learn/course"
+    },
+    {
+      "name": "Similarweb Academy",
+      "issuer": "Similarweb",
+      "reason": {
+        "en": "Official academy page read showed only the site shell; certificate terms were not confirmed.",
+        "pt": "A página oficial da academia lida mostrou só a estrutura do site; os termos do certificado não foram confirmados.",
+        "es": "La página oficial de la academia leída mostró solo la estructura del sitio; los términos del certificado no se confirmaron."
+      },
+      "source": "https://academy.similarweb.com/"
+    },
+    {
+      "name": "AI Essentials",
+      "issuer": "Grow with Google / Coursera",
+      "reason": {
+        "en": "Paid: US and Canada subscription is $49 USD per month after a 7-day free trial.",
+        "pt": "Pago: assinatura de US$ 49 por mês nos EUA e Canadá após 7 dias de teste.",
+        "es": "De pago: suscripción de 49 USD al mes en EE. UU. y Canadá tras 7 días de prueba."
+      },
+      "source": "https://grow.google/ai-essentials/"
+    },
+    {
+      "name": "OpenAI Academy courses",
+      "issuer": "OpenAI",
+      "reason": {
+        "en": "Page does not state price, certificate, duration or languages, so it cannot be confirmed as a free course with certificate.",
+        "pt": "A página não informa preço, certificado, duração nem idiomas; não dá para confirmar curso gratuito com certificado.",
+        "es": "La página no indica precio, certificado, duración ni idiomas; no se puede confirmar como curso gratuito con certificado."
+      },
+      "source": "https://academy.openai.com/pages/courses"
+    },
+    {
+      "name": "Elements of AI",
+      "issuer": "University of Helsinki / MinnaLearn",
+      "reason": {
+        "en": "Home page says free but does not state certificate, duration or languages; FAQ mentions a payment for the Building AI certificate; localized pages for pt/es not confirmed.",
+        "pt": "A home diz gratuito, mas não informa certificado, duração nem idiomas; o FAQ cita pagamento pelo certificado do Building AI; versões pt/es não confirmadas.",
+        "es": "La home indica gratuito, pero no certificado, duración ni idiomas; el FAQ menciona un pago por el certificado de Building AI; versiones pt/es sin confirmar."
+      },
+      "source": "https://www.elementsofai.com/"
+    },
+    {
+      "name": "IBM SkillsBuild AI courses",
+      "issuer": "IBM",
+      "reason": {
+        "en": "Catalog pages fetched list no individual AI courses, so none could be verified.",
+        "pt": "As páginas do catálogo lidas não listam cursos de IA individuais; nenhum pôde ser verificado.",
+        "es": "Las páginas del catálogo leídas no listan cursos de IA individuales; ninguno pudo verificarse."
+      },
+      "source": "https://skillsbuild.org/learning-catalog"
+    },
+    {
+      "name": "Generative AI learning plans",
+      "issuer": "AWS Skill Builder",
+      "reason": {
+        "en": "Catalog lists courses but gives no cost, duration, badge or language; course pages did not render.",
+        "pt": "O catálogo lista cursos, mas sem custo, duração, selo ou idioma; as páginas dos cursos não carregaram.",
+        "es": "El catálogo lista cursos, pero sin costo, duración, insignia ni idioma; las páginas de los cursos no cargaron."
+      },
+      "source": "https://aws.amazon.com/training/learn-about/generative-ai/"
+    },
+    {
+      "name": "Generative AI self-paced courses",
+      "issuer": "NVIDIA Deep Learning Institute",
+      "reason": {
+        "en": "Pages say many courses are free and certificates exist only in select courses, but no specific generative AI course was readable.",
+        "pt": "As páginas dizem que muitos cursos são gratuitos e que há certificado só em alguns, mas nenhum curso de IA generativa específico foi legível.",
+        "es": "Las páginas dicen que muchos cursos son gratuitos y que hay certificado solo en algunos, pero ningún curso de IA generativa específico fue legible."
+      },
+      "source": "https://www.nvidia.com/en-us/training/self-paced-courses/"
+    },
+    {
+      "name": "Building effective human-agent teams (beta)",
+      "issuer": "Anthropic Academy",
+      "reason": {
+        "en": "Beta, 45 minutes; badge and cost not confirmed on its own page.",
+        "pt": "Beta, 45 minutos; selo e custo não confirmados na própria página.",
+        "es": "Beta, 45 minutos; insignia y costo sin confirmar en su propia página."
+      },
+      "source": "https://academy.claude.com/"
+    },
+    {
+      "name": "Marketing digital com IA; Sua empresa no mapa",
+      "issuer": "Sebrae (partner platform)",
+      "reason": {
+        "en": "Partner platform page did not load; duration, cost and certificate unconfirmed.",
+        "pt": "A página da plataforma parceira não carregou; duração, custo e certificado sem confirmação.",
+        "es": "La página de la plataforma asociada no cargó; duración, costo y certificado sin confirmar."
+      },
+      "source": "https://loja.sebrae.com.br/cursos/cursos-online"
+    }
+  ]
+}
