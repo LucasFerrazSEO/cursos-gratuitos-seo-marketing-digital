@@ -14,7 +14,7 @@ emisor, el tema, el enlace oficial en portugués, inglés y español cuando
 esa versión existe, la duración, si emite certificado o insignia, la
 validez del certificado y la fecha de la verificación.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, con contenido bajo CC BY 4.0 y código bajo licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 > Cada fila se verificó en la página del propio emisor. Los programas
 > cambian a menudo: un curso puede cambiar de nombre o de dirección o
@@ -33,7 +33,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Google Search, Google Ads, Google Analytics, Bing, Meta, LinkedIn, TikTok, Amazon Ads, ChatGPT, Claude, Gemini |
 | Limitaciones | Los programas cambian sin aviso, algunas páginas no indican duración ni validez, y un curso gratuito no implica un examen gratuito. Ver [Limitaciones](#limitaciones) |
 | Licencia | Contenido CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con negocio en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`), ids estables como `google-analytics-certification` |
 
 ## Índice
@@ -330,11 +330,8 @@ pull request, y falla si los CSV o los README están desactualizados.
 
 ## Más información
 
-Estas páginas están escritas en portugués de Brasil.
+Esta página está escrita en portugués de Brasil.
 
-- [O que é SEO?](https://lucasferrazseo.com/glossario/seo/) (entrada del glosario de Lucas Ferraz SEO): cómo Google indexa y clasifica las páginas, con ejemplos prácticos.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (entrada del glosario de Lucas Ferraz SEO): qué es GEO, en qué se diferencia del SEO y cómo se mide la citación por IA.
-- [O que é AEO (Answer Engine Optimization)?](https://lucasferrazseo.com/glossario/aeo-answer-engine-optimization/) (entrada del glosario de Lucas Ferraz SEO): cómo una página se convierte en la respuesta directa de Google y de las IA.
 - [Fatores de ranqueamento do Google e o que os vazamentos mostram](https://lucasferraz.com/blog/fatores-de-ranqueamento-do-google/) (artículo de Lucas Ferraz): los factores de la filtración de Google (2024) y del código de Yandex (2023), verificados en la fuente.
 
 ## Repositorios relacionados

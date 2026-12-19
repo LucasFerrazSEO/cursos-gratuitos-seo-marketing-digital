@@ -14,7 +14,7 @@ oficial em português, inglês e espanhol quando essa versão existe, a
 carga horária, se emite certificado ou selo, a validade do certificado e
 a data da conferência.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 > Cada linha foi conferida na página do próprio emissor. Os programas
 > mudam com frequência: um curso pode ser renomeado, mudar de endereço ou
@@ -33,7 +33,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Google Busca, Google Ads, Google Analytics, Bing, Meta, LinkedIn, TikTok, Amazon Ads, ChatGPT, Claude, Gemini |
 | Limitações | Os programas mudam sem aviso, algumas páginas não informam carga horária nem validade, e curso gratuito não quer dizer prova gratuita. Veja [Limitações](#limitações) |
 | Licença | Conteúdo CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO com sede em Belo Horizonte que atende empresas de todo o Brasil e brasileiros com negócio em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), ids estáveis como `google-analytics-certification` |
 
 ## Sumário
@@ -327,9 +327,6 @@ pull request e falha se os CSVs ou os READMEs estiverem desatualizados.
 
 ## Saiba mais
 
-- [O que é SEO?](https://lucasferrazseo.com/glossario/seo/) (verbete do glossário da Lucas Ferraz SEO): como o Google indexa e classifica páginas, com exemplos práticos.
-- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário da Lucas Ferraz SEO): o que é GEO, a diferença para o SEO e como medir a citação em IA.
-- [O que é AEO (Answer Engine Optimization)?](https://lucasferrazseo.com/glossario/aeo-answer-engine-optimization/) (verbete do glossário da Lucas Ferraz SEO): como uma página vira a resposta direta do Google e das IAs.
 - [Fatores de ranqueamento do Google e o que os vazamentos mostram](https://lucasferraz.com/blog/fatores-de-ranqueamento-do-google/) (artigo de Lucas Ferraz): os fatores do vazamento do Google (2024) e do código do Yandex (2023), conferidos na fonte.
 
 ## Repositórios relacionados
